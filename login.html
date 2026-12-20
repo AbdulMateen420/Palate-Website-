@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in or create an account | Palate</title>
+  <meta name="description" content="Log in to Palate or create an account.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Palate</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#cuisines">Cuisines</a>
+        <a href="index.html#how">How it works</a>
+      </nav>
+      <a class="profile" href="login.html" aria-current="page" aria-label="Log in or create an account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="profile-head" cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.700 2 7.500 6"/></svg>
+        <span class="profile-tip" aria-hidden="true">Log in</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="auth">
+    <div class="wrap">
+      <div class="auth-intro">
+        <h1>Pull up a chair.</h1>
+        <p>Log in, or create an account to join Palate.</p>
+        <div class="auth-food" aria-hidden="true">
+          <img src="img/food-pizza.webp" alt="">
+          <img src="img/food-traditional.webp" alt="">
+          <img src="img/food-desserts.webp" alt="">
+          <img src="img/food-beverages.webp" alt="">
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <input type="radio" name="auth" id="tab-login" checked>
+        <input type="radio" name="auth" id="tab-register">
+        <div class="auth-tabs">
+          <label for="tab-login">Log in</label>
+          <label for="tab-register">Create account</label>
+        </div>
+
+        <form class="auth-form auth-form--login" method="dialog">
+            <label>Email<input type="email" autocomplete="email" required></label>
+            <label>Password<input type="password" autocomplete="current-password" required></label>
+            <button class="btn" type="submit">Log in</button>
+        </form>
+
+        <form class="auth-form auth-form--register" method="dialog">
+            <label>Name<input type="text" autocomplete="name" required></label>
+            <label>Email<input type="email" autocomplete="email" required></label>
+            <label>Password (8 characters or more)<input type="password" autocomplete="new-password" required minlength="8"></label>
+            <button class="btn" type="submit">Create account</button>
+        </form>
+
+        <p class="auth-note">Accounts aren’t active yet. Nothing you type here is sent or saved.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Palate is an independent directory and does not take orders. You order on the restaurant's own website.</p>
+      <p>Prices are copied from each restaurant's website on the date shown on its page and may have changed since.</p>
+    </div>
+  </footer>
+</body>
+</html>
